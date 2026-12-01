@@ -144,4 +144,4 @@ Questions et problèmes : uniquement via les [issues GitHub](https://github.com/
 
 ## Licence
 
-MIT
+[MIT](LICENSE) © 2026 Marlboro62
