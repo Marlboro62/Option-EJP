@@ -144,4 +144,4 @@ Questions et problèmes : uniquement via les [issues GitHub](https://github.com/
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Marlboro62
+[AGPL-3.0](LICENSE) © 2026 Marlboro62
