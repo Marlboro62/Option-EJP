@@ -30,7 +30,6 @@
 # Carte Option EJP
 
 [![Release](https://img.shields.io/github/v/release/Marlboro62/Option-EJP)](https://github.com/Marlboro62/Option-EJP/releases)
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Licence](https://img.shields.io/github/license/Marlboro62/Option-EJP)](LICENSE)
 [![Home Assistant 2024.10+](https://img.shields.io/badge/Home%20Assistant-2024.10%2B-41BDF5.svg)](https://www.home-assistant.io/)
@@ -74,12 +73,10 @@ Un clic sur une tuile ouvre le capteur correspondant.
 
 ## Installation
 
-### Avec HACS (recommandé)
+### Avec le Marketplace (recommandé)
 
-1. Dans HACS, cherchez **Carte Option EJP** et installez-la.
+1. Dans le **Marketplace** de Home Assistant (appelé HACS avant la version 2026.11), cherchez **Carte Option EJP** et installez-la.
 2. Rechargez la page (Ctrl+F5).
-
-Si la carte n'apparaît pas encore dans la recherche de HACS, ajoutez le dépôt à la main : menu **⋮** → **Dépôts personnalisés**, adresse `https://github.com/Marlboro62/Option-EJP`, type **Tableau de bord** (Dashboard), puis cherchez **Carte Option EJP**.
 
 ### Manuellement
 
